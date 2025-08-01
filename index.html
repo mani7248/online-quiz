@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Random Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔥 Random GK Quiz 🔥</h1>
+
+    <div id="start-screen">
+      <h2>Let's test your mind!</h2>
+      <p>There are 10 questions</p>
+      <button onclick="startQuiz()" class="start-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz" class="hide">
+      <h2 id="question">Question text</h2>
+      <div class="option">
+        <button class="btn" onclick="checkAnswer(this)">Option 1</button>
+        <button class="btn" onclick="checkAnswer(this)">Option 2</button>
+        <button class="btn" onclick="checkAnswer(this)">Option 3</button>
+        <button class="btn" onclick="checkAnswer(this)">Option 4</button>
+      </div>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div id="result" class="hide">
+      <h2>Your Score: <span id="score">0</span> / 10</h2>
+      <p>Wanna try a new random quiz?</p>
+      <button onclick="restartQuiz()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
